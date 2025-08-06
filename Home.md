@@ -25,3 +25,7 @@ Ce wiki centralise les liens vers toute la documentation nécessaire.
 
 - [Mise à jour via navigateur](https://github.com/342apps/teleinfokit/blob/a929b46a364f63438f48f1ddca8574492725f1dc/doc/update-firmware.md)
 - [Mise à jour par recompilation des sources](https://342apps.net/flashage-du-teleinfokit/) 
+
+## Partie hardware
+
+- https://github.com/342apps/teleinfokit-board
