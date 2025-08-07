@@ -15,15 +15,15 @@ Ce wiki centralise les liens vers toute la documentation nécessaire.
 
 ## Paramétrage du TeleInfoKit
 
-- [Guide d'utilisation](https://github.com/342apps/teleinfokit/blob/93efb8953ef13baa9f47dca8ebe72d3dbe2391b8/doc/user-guide.md)
+- [Guide d'utilisation](https://github.com/342apps/teleinfokit/blob/main/doc/user-guide.md)
 
 ## Intégration dans Home Assistant
 
-- [Intégration automatique](https://github.com/342apps/teleinfokit/blob/93efb8953ef13baa9f47dca8ebe72d3dbe2391b8/doc/configuration-ha.md)
+- [Intégration automatique](https://github.com/342apps/teleinfokit/blob/main/doc/configuration-ha.md)
 
 ## Mise à jour du firmware
 
-- [Mise à jour via navigateur](https://github.com/342apps/teleinfokit/blob/a929b46a364f63438f48f1ddca8574492725f1dc/doc/update-firmware.md)
+- [Mise à jour via navigateur](https://github.com/342apps/teleinfokit/blob/main/doc/update-firmware.md)
 - [Mise à jour par recompilation des sources](https://342apps.net/flashage-du-teleinfokit/) 
 
 ## Partie hardware
